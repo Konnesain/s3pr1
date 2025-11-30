@@ -1,0 +1,8 @@
+*.out
+*.o
+main
+.vscode
+pr1.pdf
+f.txt
+.gdb_history
+Схема 1/
